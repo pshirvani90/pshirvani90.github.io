@@ -556,3 +556,8 @@ body:has(.analytics-consent){padding-bottom:180px}
 @media(forced-colors:active){.analytics-consent{border:2px solid CanvasText;background:Canvas;color:CanvasText}.analytics-consent-accept,.analytics-consent-decline{border:2px solid ButtonText;background:ButtonFace;color:ButtonText}}
 @media(prefers-reduced-motion:reduce){.analytics-consent{scroll-behavior:auto}}
 #main[tabindex="-1"]:focus{outline:none}
+/* Wide concept diagrams keep their aspect ratio; data tables scroll instead of squashing. */
+.story-section>.source-image-link img[src$=".svg"]{height:auto;width:100%;max-width:100%;max-height:none}
+@media(max-width:700px){
+  .table-scroll caption{position:sticky;left:0;max-width:calc(100vw - 48px);white-space:normal;box-sizing:border-box}
+}

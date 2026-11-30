@@ -52,7 +52,8 @@
     'trade-collective.html':'B2B Marketing', 'taiste.html':'T(AI)STE Studio',
     'campaigns.html':'More Campaign Work', 'strategy.html':'Strategy Projects',
     'analytics.html':'Marketing Analytics', 'academic.html':'Academic Case Studies',
-    'campaigniq.html':'CampaignIQ'
+    'campaigniq.html':'CampaignIQ', 'paid-media.html':'Digital Campaign & Paid Media',
+    'crm-journey.html':'CRM & Customer Journey'
   };
   const file = location.pathname.split('/').pop() || 'index.html';
   const cleanLocation = new URL(location.origin + location.pathname);
@@ -79,13 +80,6 @@
     document.head.append(script);
     bindTracking();
   };
-  const comingSoonSection = link => {
-    const raw = (link.textContent || '').replace(/[↗→←]/g, ' ').replace(/\s+/g, ' ').trim();
-    const key = raw.toUpperCase();
-    if (key.includes('PAID MEDIA')) return 'Digital Campaign & Paid Media';
-    if (key.includes('CRM')) return 'CRM & Customer Journey';
-    return raw || 'Coming soon';
-  };
   const fileNameOf = url => {
     try { return decodeURIComponent(url.pathname.split('/').pop() || ''); }
     catch { return url.pathname.split('/').pop() || ''; }
@@ -110,10 +104,7 @@
       else if (/(^|\.)linkedin\.com$/.test(url.hostname)) name = 'linkedin_click';
       else if (url.origin === location.origin && url.pathname.startsWith('/campaign-analyzer')) name = 'campaigniq_click';
       else if (url.origin === location.origin && /\.(pdf|docx?)$/i.test(url.pathname) && /resume|cv/i.test(url.pathname)) name = 'resume_download';
-      else if (url.origin === location.origin && /\/coming-soon\.html$/i.test(url.pathname)) {
-        name = 'coming_soon_click';
-        params.section_name = comingSoonSection(link);
-      } else if (isDocument(url)) {
+      else if (isDocument(url)) {
         name = 'file_download';
         params.file_name = fileNameOf(url);
         params.link_url = url.href;
@@ -123,7 +114,7 @@
         params.link_domain = url.hostname.replace(/^www\./, '');
       }
       if (!name) return;
-      const dedupeKey = (name === 'outbound_click' || name === 'file_download' || name === 'coming_soon_click')
+      const dedupeKey = (name === 'outbound_click' || name === 'file_download')
         ? name + '|' + (params.link_url || params.file_name || params.section_name || '')
         : name;
       if (Date.now() - (recent.get(dedupeKey) || 0) < 1000) return;
@@ -139,7 +130,11 @@
       about:'About', 'professional-work':'Professional Experience', projects:'Independent Projects',
       capabilities:'Capabilities', 'brand-planning':'Pril Strategy', 'annual-social-strategy':'Pril Annual Social Strategy',
       'loyalty-program':'Pril Loyalty Program', 'henkel-ecommerce':'Henkel E-commerce Strategy',
-      'partner-invitation':'Partner Invitation'
+      'partner-invitation':'Partner Invitation',
+      audience:'Audience Strategy', structure:'Campaign Structure', creative:'Creative Testing',
+      budget:'Budget', tracking:'Conversion Tracking', kpis:'KPI Targets', optimization:'Optimization',
+      journey:'Journey Map', segmentation:'Segmentation', scoring:'Lead Scoring', flows:'Email and SMS Flows',
+      personalization:'Personalization', tests:'Test Plan', measurement:'Measurement'
     };
     if ('IntersectionObserver' in window) {
       const timers = new Map();
