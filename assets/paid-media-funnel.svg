@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="funnel-title funnel-desc">
+  <title id="funnel-title">Bracken full-funnel paid media structure (concept)</title>
+  <desc id="funnel-desc">A four-stage concept funnel for a fictional Canadian DTC brand: Awareness, Consideration, Conversion, and Retention, with Meta and Google Ads roles at each stage. This is a planning diagram, not a live campaign.</desc>
+  <rect width="1100" height="560" fill="#f8f8f4"/>
+  <text x="40" y="42" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#637365">CONCEPT DIAGRAM · NOT A LIVE CAMPAIGN</text>
+  <text x="40" y="78" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#202c40">Full-funnel media structure</text>
+  <text x="40" y="106" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#667185">Meta and Google Ads roles planned across a 12-week Canadian launch</text>
+
+  <!-- stage cards -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- 1 -->
+    <rect x="40" y="140" width="230" height="360" rx="4" fill="#fff" stroke="#e1e5eb"/>
+    <rect x="40" y="140" width="230" height="8" rx="4" fill="#7e9584"/>
+    <text x="60" y="178" font-size="12" letter-spacing="1.5" fill="#7e9584">01</text>
+    <text x="60" y="208" font-size="20" fill="#202c40">Awareness</text>
+    <text x="60" y="248" font-size="14" fill="#526071">Build reach among</text>
+    <text x="60" y="268" font-size="14" fill="#526071">new Canadian shoppers</text>
+    <line x1="60" y1="288" x2="250" y2="288" stroke="#e6e9e4"/>
+    <text x="60" y="318" font-size="13" font-weight="700" fill="#344568">Meta</text>
+    <text x="60" y="340" font-size="13" fill="#526071">Advantage+ prospecting</text>
+    <text x="60" y="360" font-size="13" fill="#526071">and short-form video</text>
+    <text x="60" y="392" font-size="13" font-weight="700" fill="#344568">Google</text>
+    <text x="60" y="414" font-size="13" fill="#526071">Demand Gen (optional</text>
+    <text x="60" y="434" font-size="13" fill="#526071">in later weeks) and</text>
+    <text x="60" y="454" font-size="13" fill="#526071">broad category presence</text>
+
+    <!-- arrow -->
+    <path d="M280 320h28" stroke="#768d7e" stroke-width="1.5" fill="none"/>
+    <path d="M300 314l8 6-8 6" fill="none" stroke="#768d7e" stroke-width="1.5"/>
+
+    <!-- 2 -->
+    <rect x="320" y="140" width="230" height="360" rx="4" fill="#fff" stroke="#e1e5eb"/>
+    <rect x="320" y="140" width="230" height="8" rx="4" fill="#5f7a6c"/>
+    <text x="340" y="178" font-size="12" letter-spacing="1.5" fill="#5f7a6c">02</text>
+    <text x="340" y="208" font-size="20" fill="#202c40">Consideration</text>
+    <text x="340" y="248" font-size="14" fill="#526071">Qualify interest and</text>
+    <text x="340" y="268" font-size="14" fill="#526071">drive site engagement</text>
+    <line x1="340" y1="288" x2="530" y2="288" stroke="#e6e9e4"/>
+    <text x="340" y="318" font-size="13" font-weight="700" fill="#344568">Meta</text>
+    <text x="340" y="340" font-size="13" fill="#526071">Traffic and engagement</text>
+    <text x="340" y="360" font-size="13" fill="#526071">campaigns, product</text>
+    <text x="340" y="380" font-size="13" fill="#526071">education creative</text>
+    <text x="340" y="412" font-size="13" font-weight="700" fill="#344568">Google</text>
+    <text x="340" y="434" font-size="13" fill="#526071">Search: category and</text>
+    <text x="340" y="454" font-size="13" fill="#526071">problem-solution queries</text>
+    <text x="340" y="474" font-size="13" fill="#526071">Performance Max (feed)</text>
+
+    <path d="M560 320h28" stroke="#768d7e" stroke-width="1.5" fill="none"/>
+    <path d="M580 314l8 6-8 6" fill="none" stroke="#768d7e" stroke-width="1.5"/>
+
+    <!-- 3 -->
+    <rect x="600" y="140" width="230" height="360" rx="4" fill="#fff" stroke="#e1e5eb"/>
+    <rect x="600" y="140" width="230" height="8" rx="4" fill="#3f5a4e"/>
+    <text x="620" y="178" font-size="12" letter-spacing="1.5" fill="#3f5a4e">03</text>
+    <text x="620" y="208" font-size="20" fill="#202c40">Conversion</text>
+    <text x="620" y="248" font-size="14" fill="#526071">Capture high-intent</text>
+    <text x="620" y="268" font-size="14" fill="#526071">and in-market demand</text>
+    <line x1="620" y1="288" x2="810" y2="288" stroke="#e6e9e4"/>
+    <text x="620" y="318" font-size="13" font-weight="700" fill="#344568">Meta</text>
+    <text x="620" y="340" font-size="13" fill="#526071">Retargeting: view content,</text>
+    <text x="620" y="360" font-size="13" fill="#526071">add to cart, checkout</text>
+    <text x="620" y="392" font-size="13" font-weight="700" fill="#344568">Google</text>
+    <text x="620" y="414" font-size="13" fill="#526071">Brand search always on</text>
+    <text x="620" y="434" font-size="13" fill="#526071">Shopping / PMax for</text>
+    <text x="620" y="454" font-size="13" fill="#526071">purchase-optimized bids</text>
+
+    <path d="M840 320h28" stroke="#768d7e" stroke-width="1.5" fill="none"/>
+    <path d="M860 314l8 6-8 6" fill="none" stroke="#768d7e" stroke-width="1.5"/>
+
+    <!-- 4 -->
+    <rect x="880" y="140" width="180" height="360" rx="4" fill="#f4f5f1" stroke="#e1e5eb"/>
+    <rect x="880" y="140" width="180" height="8" rx="4" fill="#283f55"/>
+    <text x="900" y="178" font-size="12" letter-spacing="1.5" fill="#283f55">04</text>
+    <text x="900" y="208" font-size="20" fill="#202c40">Retention</text>
+    <text x="900" y="248" font-size="14" fill="#526071">Protect buyers and</text>
+    <text x="900" y="268" font-size="14" fill="#526071">feed CRM journeys</text>
+    <line x1="900" y1="288" x2="1040" y2="288" stroke="#e6e9e4"/>
+    <text x="900" y="318" font-size="13" font-weight="700" fill="#344568">Exclusions</text>
+    <text x="900" y="340" font-size="13" fill="#526071">Purchasers removed</text>
+    <text x="900" y="360" font-size="13" fill="#526071">from prospecting</text>
+    <text x="900" y="392" font-size="13" font-weight="700" fill="#344568">Next step</text>
+    <text x="900" y="414" font-size="13" fill="#526071">HubSpot onboarding,</text>
+    <text x="900" y="434" font-size="13" fill="#526071">refill, and win-back</text>
+    <text x="900" y="454" font-size="13" fill="#526071">(see CRM case)</text>
+  </g>
+</svg>

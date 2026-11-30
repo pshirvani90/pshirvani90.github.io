@@ -1,0 +1,505 @@
+Date,Platform,Campaign,Funnel Stage,Impressions,Clicks,Spend (CAD),Purchases,Revenue (CAD)
+2026-03-02,Meta,Prospecting - Broad,Awareness,4822,65,75.44,0,0.00
+2026-03-02,Meta,Prospecting - Interest,Consideration,3837,54,64.26,1,55.40
+2026-03-02,Meta,Retargeting,Conversion,2073,40,36.67,1,54.14
+2026-03-02,Google Ads,Search - Brand,Conversion,279,29,24.00,1,53.17
+2026-03-02,Google Ads,Search - Non-brand,Consideration,893,50,68.67,0,0.00
+2026-03-02,Google Ads,Performance Max,Conversion,4395,78,57.77,3,168.07
+2026-03-03,Meta,Prospecting - Broad,Awareness,5508,66,78.54,0,0.00
+2026-03-03,Meta,Prospecting - Interest,Consideration,2325,37,59.64,0,0.00
+2026-03-03,Meta,Retargeting,Conversion,2194,45,40.24,1,55.06
+2026-03-03,Google Ads,Search - Brand,Conversion,390,34,27.55,1,56.09
+2026-03-03,Google Ads,Search - Non-brand,Consideration,718,44,66.39,0,0.00
+2026-03-03,Google Ads,Performance Max,Conversion,4418,83,61.93,3,146.41
+2026-03-04,Meta,Prospecting - Broad,Awareness,4771,65,69.79,0,0.00
+2026-03-04,Meta,Prospecting - Interest,Consideration,4294,52,60.22,1,47.64
+2026-03-04,Meta,Retargeting,Conversion,2309,46,44.22,2,94.10
+2026-03-04,Google Ads,Search - Brand,Conversion,544,48,30.21,1,48.80
+2026-03-04,Google Ads,Search - Non-brand,Consideration,958,50,90.91,1,48.06
+2026-03-04,Google Ads,Performance Max,Conversion,3429,64,63.11,1,57.87
+2026-03-05,Meta,Prospecting - Broad,Awareness,5493,71,74.23,0,0.00
+2026-03-05,Meta,Prospecting - Interest,Consideration,3515,50,57.95,0,0.00
+2026-03-05,Meta,Retargeting,Conversion,1772,44,42.60,1,52.64
+2026-03-05,Google Ads,Search - Brand,Conversion,625,50,32.78,2,111.43
+2026-03-05,Google Ads,Search - Non-brand,Consideration,855,50,75.12,1,47.88
+2026-03-05,Google Ads,Performance Max,Conversion,4123,77,75.43,2,93.41
+2026-03-06,Meta,Prospecting - Broad,Awareness,4876,54,71.32,0,0.00
+2026-03-06,Meta,Prospecting - Interest,Consideration,4106,54,74.31,0,0.00
+2026-03-06,Meta,Retargeting,Conversion,1980,44,39.31,2,106.29
+2026-03-06,Google Ads,Search - Brand,Conversion,413,34,28.12,0,0.00
+2026-03-06,Google Ads,Search - Non-brand,Consideration,1173,58,81.43,0,0.00
+2026-03-06,Google Ads,Performance Max,Conversion,3589,72,60.24,3,161.05
+2026-03-07,Meta,Prospecting - Broad,Awareness,7149,77,89.18,0,0.00
+2026-03-07,Meta,Prospecting - Interest,Consideration,3381,54,77.50,0,0.00
+2026-03-07,Meta,Retargeting,Conversion,2090,43,45.76,2,92.69
+2026-03-07,Google Ads,Search - Brand,Conversion,397,40,31.09,1,54.27
+2026-03-07,Google Ads,Search - Non-brand,Consideration,926,49,91.76,0,0.00
+2026-03-07,Google Ads,Performance Max,Conversion,4622,90,76.69,3,210.49
+2026-03-08,Meta,Prospecting - Broad,Awareness,6647,82,89.13,0,0.00
+2026-03-08,Meta,Prospecting - Interest,Consideration,3011,47,73.23,0,0.00
+2026-03-08,Meta,Retargeting,Conversion,2293,50,50.16,2,92.91
+2026-03-08,Google Ads,Search - Brand,Conversion,600,56,33.58,2,96.61
+2026-03-08,Google Ads,Search - Non-brand,Consideration,963,55,91.01,1,48.63
+2026-03-08,Google Ads,Performance Max,Conversion,3852,73,59.98,2,95.08
+2026-03-09,Meta,Prospecting - Broad,Awareness,6933,82,98.11,0,0.00
+2026-03-09,Meta,Prospecting - Interest,Consideration,4567,63,75.13,1,56.93
+2026-03-09,Meta,Retargeting,Conversion,2506,57,53.16,2,94.23
+2026-03-09,Google Ads,Search - Brand,Conversion,393,39,31.77,1,57.38
+2026-03-09,Google Ads,Search - Non-brand,Consideration,1027,56,81.61,0,0.00
+2026-03-09,Google Ads,Performance Max,Conversion,4259,77,69.72,2,111.96
+2026-03-10,Meta,Prospecting - Broad,Awareness,8722,91,101.90,0,0.00
+2026-03-10,Meta,Prospecting - Interest,Consideration,3041,43,62.82,0,0.00
+2026-03-10,Meta,Retargeting,Conversion,2244,49,41.55,1,55.86
+2026-03-10,Google Ads,Search - Brand,Conversion,604,47,29.82,2,102.06
+2026-03-10,Google Ads,Search - Non-brand,Consideration,883,53,92.50,1,54.03
+2026-03-10,Google Ads,Performance Max,Conversion,4705,77,66.27,2,102.70
+2026-03-11,Meta,Prospecting - Broad,Awareness,8556,96,96.42,0,0.00
+2026-03-11,Meta,Prospecting - Interest,Consideration,3519,53,74.58,0,0.00
+2026-03-11,Meta,Retargeting,Conversion,2659,66,55.43,3,141.11
+2026-03-11,Google Ads,Search - Brand,Conversion,421,43,32.48,1,52.57
+2026-03-11,Google Ads,Search - Non-brand,Consideration,892,56,100.90,0,0.00
+2026-03-11,Google Ads,Performance Max,Conversion,3616,71,67.56,3,163.35
+2026-03-12,Meta,Prospecting - Broad,Awareness,4750,65,84.23,0,0.00
+2026-03-12,Meta,Prospecting - Interest,Consideration,4148,65,81.98,1,49.79
+2026-03-12,Meta,Retargeting,Conversion,2025,45,43.97,2,103.09
+2026-03-12,Google Ads,Search - Brand,Conversion,456,36,28.77,1,47.58
+2026-03-12,Google Ads,Search - Non-brand,Consideration,974,48,87.59,0,0.00
+2026-03-12,Google Ads,Performance Max,Conversion,4343,83,80.46,3,206.44
+2026-03-13,Meta,Prospecting - Broad,Awareness,9964,110,106.34,1,49.06
+2026-03-13,Meta,Prospecting - Interest,Consideration,4134,58,81.94,1,52.46
+2026-03-13,Meta,Retargeting,Conversion,2113,51,48.23,2,96.05
+2026-03-13,Google Ads,Search - Brand,Conversion,498,45,37.67,1,47.93
+2026-03-13,Google Ads,Search - Non-brand,Consideration,1011,57,94.73,0,0.00
+2026-03-13,Google Ads,Performance Max,Conversion,4653,91,77.05,3,206.36
+2026-03-14,Meta,Prospecting - Broad,Awareness,8597,104,100.74,0,0.00
+2026-03-14,Meta,Prospecting - Interest,Consideration,5135,71,87.86,1,50.87
+2026-03-14,Meta,Retargeting,Conversion,2348,51,56.89,1,47.82
+2026-03-14,Google Ads,Search - Brand,Conversion,544,43,35.88,2,91.37
+2026-03-14,Google Ads,Search - Non-brand,Consideration,988,57,86.54,0,0.00
+2026-03-14,Google Ads,Performance Max,Conversion,5557,107,80.75,3,155.51
+2026-03-15,Meta,Prospecting - Broad,Awareness,7253,88,89.59,0,0.00
+2026-03-15,Meta,Prospecting - Interest,Consideration,4496,57,77.18,0,0.00
+2026-03-15,Meta,Retargeting,Conversion,2288,56,55.02,2,112.41
+2026-03-15,Google Ads,Search - Brand,Conversion,415,41,32.39,2,98.76
+2026-03-15,Google Ads,Search - Non-brand,Consideration,967,49,91.47,1,56.59
+2026-03-15,Google Ads,Performance Max,Conversion,4615,89,70.53,3,139.87
+2026-03-16,Meta,Prospecting - Broad,Awareness,7534,98,108.21,0,0.00
+2026-03-16,Meta,Prospecting - Interest,Consideration,5937,76,84.99,1,56.89
+2026-03-16,Meta,Retargeting,Conversion,3275,72,61.22,3,155.22
+2026-03-16,Google Ads,Search - Brand,Conversion,743,58,37.77,1,45.87
+2026-03-16,Google Ads,Search - Non-brand,Consideration,1069,60,99.93,0,0.00
+2026-03-16,Google Ads,Performance Max,Conversion,3622,75,73.36,3,186.40
+2026-03-17,Meta,Prospecting - Broad,Awareness,5571,66,86.82,0,0.00
+2026-03-17,Meta,Prospecting - Interest,Consideration,4378,60,80.98,1,45.56
+2026-03-17,Meta,Retargeting,Conversion,2666,53,57.81,2,109.44
+2026-03-17,Google Ads,Search - Brand,Conversion,677,55,35.32,2,91.19
+2026-03-17,Google Ads,Search - Non-brand,Consideration,1058,62,111.76,1,53.34
+2026-03-17,Google Ads,Performance Max,Conversion,4873,88,79.45,3,222.19
+2026-03-18,Meta,Prospecting - Broad,Awareness,5671,73,94.16,0,0.00
+2026-03-18,Meta,Prospecting - Interest,Consideration,3401,53,80.72,1,55.08
+2026-03-18,Meta,Retargeting,Conversion,2667,63,59.78,2,99.42
+2026-03-18,Google Ads,Search - Brand,Conversion,706,61,36.57,2,106.54
+2026-03-18,Google Ads,Search - Non-brand,Consideration,843,49,93.36,0,0.00
+2026-03-18,Google Ads,Performance Max,Conversion,5497,96,84.80,4,267.49
+2026-03-19,Meta,Prospecting - Broad,Awareness,6461,89,109.31,0,0.00
+2026-03-19,Meta,Prospecting - Interest,Consideration,5441,74,90.39,1,47.86
+2026-03-19,Meta,Retargeting,Conversion,3161,64,54.13,3,157.01
+2026-03-19,Google Ads,Search - Brand,Conversion,483,44,37.57,2,106.89
+2026-03-19,Google Ads,Search - Non-brand,Consideration,1413,80,112.66,1,45.96
+2026-03-19,Google Ads,Performance Max,Conversion,6919,123,95.22,3,206.59
+2026-03-20,Meta,Prospecting - Broad,Awareness,8247,112,108.14,1,52.04
+2026-03-20,Meta,Prospecting - Interest,Consideration,5244,69,88.14,1,52.47
+2026-03-20,Meta,Retargeting,Conversion,2442,50,53.37,1,48.49
+2026-03-20,Google Ads,Search - Brand,Conversion,530,51,32.83,2,113.44
+2026-03-20,Google Ads,Search - Non-brand,Consideration,1282,81,112.44,1,46.33
+2026-03-20,Google Ads,Performance Max,Conversion,6275,112,96.04,5,290.83
+2026-03-21,Meta,Prospecting - Broad,Awareness,6385,82,106.96,0,0.00
+2026-03-21,Meta,Prospecting - Interest,Consideration,5548,69,95.15,1,51.15
+2026-03-21,Meta,Retargeting,Conversion,2861,63,52.78,2,101.96
+2026-03-21,Google Ads,Search - Brand,Conversion,686,57,40.56,2,101.38
+2026-03-21,Google Ads,Search - Non-brand,Consideration,1086,69,115.07,1,54.66
+2026-03-21,Google Ads,Performance Max,Conversion,5230,105,80.08,4,266.40
+2026-03-22,Meta,Prospecting - Broad,Awareness,7827,99,103.22,1,52.86
+2026-03-22,Meta,Prospecting - Interest,Consideration,4931,63,91.70,1,57.76
+2026-03-22,Meta,Retargeting,Conversion,3165,60,66.11,1,48.82
+2026-03-22,Google Ads,Search - Brand,Conversion,636,50,38.31,2,92.62
+2026-03-22,Google Ads,Search - Non-brand,Consideration,965,54,94.40,1,50.10
+2026-03-22,Google Ads,Performance Max,Conversion,6488,111,87.61,4,279.87
+2026-03-23,Meta,Prospecting - Broad,Awareness,7361,97,95.37,1,55.10
+2026-03-23,Meta,Prospecting - Interest,Consideration,4823,63,81.76,1,50.05
+2026-03-23,Meta,Retargeting,Conversion,2627,55,62.38,2,109.62
+2026-03-23,Google Ads,Search - Brand,Conversion,734,63,44.78,2,112.87
+2026-03-23,Google Ads,Search - Non-brand,Consideration,1210,68,95.51,1,54.04
+2026-03-23,Google Ads,Performance Max,Conversion,5590,88,84.06,3,161.24
+2026-03-24,Meta,Prospecting - Broad,Awareness,7196,92,96.98,1,48.96
+2026-03-24,Meta,Prospecting - Interest,Consideration,4247,63,81.01,1,46.88
+2026-03-24,Meta,Retargeting,Conversion,2599,64,64.29,3,170.75
+2026-03-24,Google Ads,Search - Brand,Conversion,584,50,39.57,1,50.43
+2026-03-24,Google Ads,Search - Non-brand,Consideration,1317,67,125.36,1,50.01
+2026-03-24,Google Ads,Performance Max,Conversion,5950,103,87.01,3,157.53
+2026-03-25,Meta,Prospecting - Broad,Awareness,8097,107,122.48,1,47.63
+2026-03-25,Meta,Prospecting - Interest,Consideration,4986,65,99.16,0,0.00
+2026-03-25,Meta,Retargeting,Conversion,2462,62,62.15,3,166.63
+2026-03-25,Google Ads,Search - Brand,Conversion,497,49,35.54,1,46.42
+2026-03-25,Google Ads,Search - Non-brand,Consideration,1336,64,120.45,1,47.22
+2026-03-25,Google Ads,Performance Max,Conversion,6486,108,98.80,3,220.20
+2026-03-26,Meta,Prospecting - Broad,Awareness,8008,93,114.76,0,0.00
+2026-03-26,Meta,Prospecting - Interest,Consideration,5160,73,98.11,1,54.33
+2026-03-26,Meta,Retargeting,Conversion,3060,74,69.93,3,168.49
+2026-03-26,Google Ads,Search - Brand,Conversion,562,57,45.27,3,160.42
+2026-03-26,Google Ads,Search - Non-brand,Consideration,1087,65,114.84,1,50.70
+2026-03-26,Google Ads,Performance Max,Conversion,4253,88,83.39,3,142.54
+2026-03-27,Meta,Prospecting - Broad,Awareness,8502,96,105.33,1,46.15
+2026-03-27,Meta,Prospecting - Interest,Consideration,5234,77,89.14,1,47.66
+2026-03-27,Meta,Retargeting,Conversion,2506,57,54.77,3,137.57
+2026-03-27,Google Ads,Search - Brand,Conversion,697,57,37.09,2,108.89
+2026-03-27,Google Ads,Search - Non-brand,Consideration,1606,80,118.87,1,47.57
+2026-03-27,Google Ads,Performance Max,Conversion,6811,124,101.87,5,308.68
+2026-03-28,Meta,Prospecting - Broad,Awareness,6252,84,108.72,0,0.00
+2026-03-28,Meta,Prospecting - Interest,Consideration,6372,82,108.98,1,57.35
+2026-03-28,Meta,Retargeting,Conversion,3332,74,69.67,3,146.58
+2026-03-28,Google Ads,Search - Brand,Conversion,776,64,48.86,2,102.72
+2026-03-28,Google Ads,Search - Non-brand,Consideration,1055,62,112.63,1,47.38
+2026-03-28,Google Ads,Performance Max,Conversion,6249,104,85.98,4,259.54
+2026-03-29,Meta,Prospecting - Broad,Awareness,8339,93,123.59,0,0.00
+2026-03-29,Meta,Prospecting - Interest,Consideration,6175,95,105.00,2,111.53
+2026-03-29,Meta,Retargeting,Conversion,2673,63,56.64,2,102.90
+2026-03-29,Google Ads,Search - Brand,Conversion,555,51,42.76,2,98.45
+2026-03-29,Google Ads,Search - Non-brand,Consideration,1306,81,129.01,1,55.82
+2026-03-29,Google Ads,Performance Max,Conversion,5514,100,88.62,3,167.67
+2026-03-30,Meta,Prospecting - Broad,Awareness,10213,107,113.46,0,0.00
+2026-03-30,Meta,Prospecting - Interest,Consideration,5529,82,104.76,1,50.37
+2026-03-30,Meta,Retargeting,Conversion,2373,57,64.85,2,91.11
+2026-03-30,Google Ads,Search - Brand,Conversion,650,54,42.12,2,102.35
+2026-03-30,Google Ads,Search - Non-brand,Consideration,884,53,102.61,0,0.00
+2026-03-30,Google Ads,Performance Max,Conversion,6064,110,92.21,3,198.61
+2026-03-31,Meta,Prospecting - Broad,Awareness,8834,98,117.89,0,0.00
+2026-03-31,Meta,Prospecting - Interest,Consideration,4268,61,94.58,1,49.58
+2026-03-31,Meta,Retargeting,Conversion,4430,87,72.97,3,161.83
+2026-03-31,Google Ads,Search - Brand,Conversion,836,73,47.07,3,211.49
+2026-03-31,Google Ads,Search - Non-brand,Consideration,1445,71,106.85,1,50.53
+2026-03-31,Google Ads,Performance Max,Conversion,4939,87,86.90,3,214.24
+2026-04-01,Meta,Prospecting - Broad,Awareness,9155,106,133.27,1,50.60
+2026-04-01,Meta,Prospecting - Interest,Consideration,4512,67,86.28,1,55.36
+2026-04-01,Meta,Retargeting,Conversion,3696,70,70.54,2,99.42
+2026-04-01,Google Ads,Search - Brand,Conversion,862,75,46.89,3,166.03
+2026-04-01,Google Ads,Search - Non-brand,Consideration,1603,79,135.43,1,56.78
+2026-04-01,Google Ads,Performance Max,Conversion,6859,123,102.42,3,217.58
+2026-04-02,Meta,Prospecting - Broad,Awareness,9870,126,143.20,1,47.89
+2026-04-02,Meta,Prospecting - Interest,Consideration,6489,83,115.88,1,48.49
+2026-04-02,Meta,Retargeting,Conversion,3208,67,69.72,3,149.86
+2026-04-02,Google Ads,Search - Brand,Conversion,693,71,44.94,2,113.60
+2026-04-02,Google Ads,Search - Non-brand,Consideration,1335,75,126.59,1,56.87
+2026-04-02,Google Ads,Performance Max,Conversion,6518,121,117.33,3,223.19
+2026-04-03,Meta,Prospecting - Broad,Awareness,8329,92,118.49,1,55.88
+2026-04-03,Meta,Prospecting - Interest,Consideration,5622,69,93.75,0,0.00
+2026-04-03,Meta,Retargeting,Conversion,3056,70,79.09,2,107.73
+2026-04-03,Google Ads,Search - Brand,Conversion,771,71,49.29,3,136.81
+2026-04-03,Google Ads,Search - Non-brand,Consideration,1434,70,115.11,1,52.58
+2026-04-03,Google Ads,Performance Max,Conversion,6344,106,93.38,4,247.94
+2026-04-04,Meta,Prospecting - Broad,Awareness,11098,140,133.53,1,57.50
+2026-04-04,Meta,Prospecting - Interest,Consideration,5998,82,107.94,1,54.09
+2026-04-04,Meta,Retargeting,Conversion,3215,70,75.26,3,223.88
+2026-04-04,Google Ads,Search - Brand,Conversion,838,74,51.53,3,170.44
+2026-04-04,Google Ads,Search - Non-brand,Consideration,1436,77,129.07,1,49.44
+2026-04-04,Google Ads,Performance Max,Conversion,4788,97,90.79,4,264.67
+2026-04-05,Meta,Prospecting - Broad,Awareness,10716,132,139.44,1,46.96
+2026-04-05,Meta,Prospecting - Interest,Consideration,5705,77,104.38,1,54.17
+2026-04-05,Meta,Retargeting,Conversion,3861,80,71.27,3,145.12
+2026-04-05,Google Ads,Search - Brand,Conversion,483,50,41.04,2,112.65
+2026-04-05,Google Ads,Search - Non-brand,Consideration,1380,70,126.59,1,52.55
+2026-04-05,Google Ads,Performance Max,Conversion,8040,157,118.91,4,260.89
+2026-04-06,Meta,Prospecting - Broad,Awareness,14367,159,148.95,1,49.49
+2026-04-06,Meta,Prospecting - Interest,Consideration,3972,61,93.26,1,49.89
+2026-04-06,Meta,Retargeting,Conversion,4692,89,73.40,4,246.40
+2026-04-06,Google Ads,Search - Brand,Conversion,557,57,47.69,2,96.01
+2026-04-06,Google Ads,Search - Non-brand,Consideration,1059,65,123.15,1,55.97
+2026-04-06,Google Ads,Performance Max,Conversion,7288,118,102.65,5,347.71
+2026-04-07,Meta,Prospecting - Broad,Awareness,9344,102,120.90,1,46.03
+2026-04-07,Meta,Prospecting - Interest,Consideration,5002,66,95.79,1,56.37
+2026-04-07,Meta,Retargeting,Conversion,3845,90,77.05,4,255.06
+2026-04-07,Google Ads,Search - Brand,Conversion,758,64,42.18,3,143.63
+2026-04-07,Google Ads,Search - Non-brand,Consideration,1386,80,120.05,1,50.09
+2026-04-07,Google Ads,Performance Max,Conversion,6210,115,113.91,3,196.77
+2026-04-08,Meta,Prospecting - Broad,Awareness,11340,127,151.52,1,46.53
+2026-04-08,Meta,Prospecting - Interest,Consideration,6776,96,125.83,1,45.97
+2026-04-08,Meta,Retargeting,Conversion,4102,83,75.46,3,186.00
+2026-04-08,Google Ads,Search - Brand,Conversion,700,58,45.69,2,104.63
+2026-04-08,Google Ads,Search - Non-brand,Consideration,1034,65,121.69,0,0.00
+2026-04-08,Google Ads,Performance Max,Conversion,6934,141,118.17,5,286.00
+2026-04-09,Meta,Prospecting - Broad,Awareness,10138,117,138.17,1,55.27
+2026-04-09,Meta,Prospecting - Interest,Consideration,5403,83,111.74,1,51.96
+2026-04-09,Meta,Retargeting,Conversion,4048,97,84.16,3,159.20
+2026-04-09,Google Ads,Search - Brand,Conversion,660,64,45.49,3,166.12
+2026-04-09,Google Ads,Search - Non-brand,Consideration,1519,77,125.12,1,51.69
+2026-04-09,Google Ads,Performance Max,Conversion,5537,106,95.68,4,282.03
+2026-04-10,Meta,Prospecting - Broad,Awareness,12117,124,124.25,1,50.88
+2026-04-10,Meta,Prospecting - Interest,Consideration,5872,90,110.49,1,56.84
+2026-04-10,Meta,Retargeting,Conversion,3235,77,76.53,3,141.73
+2026-04-10,Google Ads,Search - Brand,Conversion,911,77,47.15,3,156.08
+2026-04-10,Google Ads,Search - Non-brand,Consideration,1551,75,127.75,1,47.56
+2026-04-10,Google Ads,Performance Max,Conversion,7084,135,104.19,6,387.24
+2026-04-11,Meta,Prospecting - Broad,Awareness,9519,110,120.71,0,0.00
+2026-04-11,Meta,Prospecting - Interest,Consideration,4838,73,98.11,1,47.22
+2026-04-11,Meta,Retargeting,Conversion,3715,70,74.81,2,113.24
+2026-04-11,Google Ads,Search - Brand,Conversion,771,65,45.11,2,92.73
+2026-04-11,Google Ads,Search - Non-brand,Consideration,1040,62,119.58,1,48.29
+2026-04-11,Google Ads,Performance Max,Conversion,7123,118,105.31,4,285.78
+2026-04-12,Meta,Prospecting - Broad,Awareness,9182,126,134.84,1,45.90
+2026-04-12,Meta,Prospecting - Interest,Consideration,6516,79,111.67,1,54.16
+2026-04-12,Meta,Retargeting,Conversion,3436,84,85.06,3,151.06
+2026-04-12,Google Ads,Search - Brand,Conversion,838,82,56.37,3,149.34
+2026-04-12,Google Ads,Search - Non-brand,Consideration,1530,76,127.23,1,48.10
+2026-04-12,Google Ads,Performance Max,Conversion,7855,139,113.90,7,431.71
+2026-04-13,Meta,Prospecting - Broad,Awareness,13370,155,157.60,1,54.11
+2026-04-13,Meta,Prospecting - Interest,Consideration,7551,90,111.50,1,48.70
+2026-04-13,Meta,Retargeting,Conversion,2859,67,75.04,2,99.90
+2026-04-13,Google Ads,Search - Brand,Conversion,645,56,46.31,3,163.57
+2026-04-13,Google Ads,Search - Non-brand,Consideration,2221,116,159.50,2,92.89
+2026-04-13,Google Ads,Performance Max,Conversion,8088,157,129.63,6,322.63
+2026-04-14,Meta,Prospecting - Broad,Awareness,12944,134,137.61,1,52.90
+2026-04-14,Meta,Prospecting - Interest,Consideration,5848,80,99.96,1,47.11
+2026-04-14,Meta,Retargeting,Conversion,3888,91,82.33,3,189.02
+2026-04-14,Google Ads,Search - Brand,Conversion,735,70,47.11,3,150.82
+2026-04-14,Google Ads,Search - Non-brand,Consideration,2057,106,157.74,1,48.12
+2026-04-14,Google Ads,Performance Max,Conversion,7299,137,100.27,5,333.58
+2026-04-15,Meta,Prospecting - Broad,Awareness,12204,154,162.42,2,96.25
+2026-04-15,Meta,Prospecting - Interest,Consideration,5465,87,122.89,2,96.71
+2026-04-15,Meta,Retargeting,Conversion,4444,96,80.61,3,184.63
+2026-04-15,Google Ads,Search - Brand,Conversion,812,73,49.88,3,142.20
+2026-04-15,Google Ads,Search - Non-brand,Consideration,1704,84,137.98,1,48.43
+2026-04-15,Google Ads,Performance Max,Conversion,7025,123,102.09,3,210.98
+2026-04-16,Meta,Prospecting - Broad,Awareness,10255,130,150.72,1,50.33
+2026-04-16,Meta,Prospecting - Interest,Consideration,7226,98,111.56,1,51.65
+2026-04-16,Meta,Retargeting,Conversion,3921,82,79.53,3,137.08
+2026-04-16,Google Ads,Search - Brand,Conversion,653,60,49.31,2,107.64
+2026-04-16,Google Ads,Search - Non-brand,Consideration,1391,79,128.74,2,99.95
+2026-04-16,Google Ads,Performance Max,Conversion,6076,118,118.95,5,319.36
+2026-04-17,Meta,Prospecting - Broad,Awareness,11265,126,138.34,1,56.50
+2026-04-17,Meta,Prospecting - Interest,Consideration,6057,73,112.17,1,51.79
+2026-04-17,Meta,Retargeting,Conversion,3112,78,73.07,3,143.48
+2026-04-17,Google Ads,Search - Brand,Conversion,745,62,47.48,2,104.51
+2026-04-17,Google Ads,Search - Non-brand,Consideration,1663,91,137.61,2,104.63
+2026-04-17,Google Ads,Performance Max,Conversion,6812,135,120.63,7,396.84
+2026-04-18,Meta,Prospecting - Broad,Awareness,9366,106,135.60,1,54.17
+2026-04-18,Meta,Prospecting - Interest,Consideration,5151,79,122.80,1,53.23
+2026-04-18,Meta,Retargeting,Conversion,3661,77,77.31,3,164.53
+2026-04-18,Google Ads,Search - Brand,Conversion,951,79,52.21,3,142.92
+2026-04-18,Google Ads,Search - Non-brand,Consideration,2074,99,142.72,1,46.69
+2026-04-18,Google Ads,Performance Max,Conversion,9168,163,123.44,8,463.14
+2026-04-19,Meta,Prospecting - Broad,Awareness,7502,100,127.74,0,0.00
+2026-04-19,Meta,Prospecting - Interest,Consideration,5842,79,116.55,1,48.57
+2026-04-19,Meta,Retargeting,Conversion,4285,90,82.54,4,280.13
+2026-04-19,Google Ads,Search - Brand,Conversion,871,77,56.78,3,213.02
+2026-04-19,Google Ads,Search - Non-brand,Consideration,1764,86,156.25,1,53.84
+2026-04-19,Google Ads,Performance Max,Conversion,8938,137,106.91,6,400.86
+2026-04-20,Meta,Prospecting - Broad,Awareness,12967,164,162.19,1,53.37
+2026-04-20,Meta,Prospecting - Interest,Consideration,4550,73,112.69,1,54.39
+2026-04-20,Meta,Retargeting,Conversion,4055,83,68.65,3,231.72
+2026-04-20,Google Ads,Search - Brand,Conversion,867,67,45.80,3,154.47
+2026-04-20,Google Ads,Search - Non-brand,Consideration,1479,89,136.73,2,97.95
+2026-04-20,Google Ads,Performance Max,Conversion,6355,123,112.51,6,352.16
+2026-04-21,Meta,Prospecting - Broad,Awareness,10039,131,150.41,1,47.61
+2026-04-21,Meta,Prospecting - Interest,Consideration,5169,67,102.58,1,46.92
+2026-04-21,Meta,Retargeting,Conversion,3993,90,73.43,3,159.85
+2026-04-21,Google Ads,Search - Brand,Conversion,825,74,48.18,3,146.01
+2026-04-21,Google Ads,Search - Non-brand,Consideration,1428,88,123.00,1,46.39
+2026-04-21,Google Ads,Performance Max,Conversion,5844,121,105.22,3,225.34
+2026-04-22,Meta,Prospecting - Broad,Awareness,9822,129,141.47,1,46.13
+2026-04-22,Meta,Prospecting - Interest,Consideration,5751,83,118.05,1,57.24
+2026-04-22,Meta,Retargeting,Conversion,3458,75,86.01,3,218.17
+2026-04-22,Google Ads,Search - Brand,Conversion,954,77,46.66,2,92.68
+2026-04-22,Google Ads,Search - Non-brand,Consideration,1458,76,136.12,1,45.53
+2026-04-22,Google Ads,Performance Max,Conversion,6851,105,106.18,4,278.07
+2026-04-23,Meta,Prospecting - Broad,Awareness,10836,126,154.60,1,55.84
+2026-04-23,Meta,Prospecting - Interest,Consideration,6492,80,125.63,2,100.95
+2026-04-23,Meta,Retargeting,Conversion,3731,92,82.30,3,158.02
+2026-04-23,Google Ads,Search - Brand,Conversion,794,69,47.46,3,166.87
+2026-04-23,Google Ads,Search - Non-brand,Consideration,1505,79,136.36,1,56.81
+2026-04-23,Google Ads,Performance Max,Conversion,8540,146,110.07,7,384.51
+2026-04-24,Meta,Prospecting - Broad,Awareness,10520,133,152.50,1,46.73
+2026-04-24,Meta,Prospecting - Interest,Consideration,5963,82,103.83,1,51.74
+2026-04-24,Meta,Retargeting,Conversion,3675,82,75.28,4,239.90
+2026-04-24,Google Ads,Search - Brand,Conversion,879,85,57.58,3,173.56
+2026-04-24,Google Ads,Search - Non-brand,Consideration,1450,73,139.15,1,54.30
+2026-04-24,Google Ads,Performance Max,Conversion,6881,130,105.05,7,395.70
+2026-04-25,Meta,Prospecting - Broad,Awareness,8657,119,128.64,1,53.40
+2026-04-25,Meta,Prospecting - Interest,Consideration,6255,80,112.04,1,56.59
+2026-04-25,Meta,Retargeting,Conversion,3828,84,85.81,3,187.35
+2026-04-25,Google Ads,Search - Brand,Conversion,832,74,56.92,3,202.75
+2026-04-25,Google Ads,Search - Non-brand,Consideration,1612,91,137.21,2,103.79
+2026-04-25,Google Ads,Performance Max,Conversion,6186,110,99.97,4,264.49
+2026-04-26,Meta,Prospecting - Broad,Awareness,13534,161,160.54,2,109.41
+2026-04-26,Meta,Prospecting - Interest,Consideration,4712,76,109.77,1,56.34
+2026-04-26,Meta,Retargeting,Conversion,2734,60,68.85,2,111.99
+2026-04-26,Google Ads,Search - Brand,Conversion,659,65,54.00,3,155.55
+2026-04-26,Google Ads,Search - Non-brand,Consideration,1906,117,163.18,2,97.12
+2026-04-26,Google Ads,Performance Max,Conversion,8125,148,127.01,8,430.83
+2026-04-27,Meta,Prospecting - Broad,Awareness,10721,112,132.73,1,55.32
+2026-04-27,Meta,Prospecting - Interest,Consideration,6211,95,115.97,2,110.24
+2026-04-27,Meta,Retargeting,Conversion,2940,70,78.67,2,100.02
+2026-04-27,Google Ads,Search - Brand,Conversion,871,75,45.49,3,223.65
+2026-04-27,Google Ads,Search - Non-brand,Consideration,1603,85,125.82,2,106.36
+2026-04-27,Google Ads,Performance Max,Conversion,8471,175,130.31,6,373.33
+2026-04-28,Meta,Prospecting - Broad,Awareness,11878,130,158.19,1,50.83
+2026-04-28,Meta,Prospecting - Interest,Consideration,5918,78,99.38,1,48.91
+2026-04-28,Meta,Retargeting,Conversion,3847,77,79.93,3,162.44
+2026-04-28,Google Ads,Search - Brand,Conversion,1015,81,51.16,4,265.46
+2026-04-28,Google Ads,Search - Non-brand,Consideration,1459,92,136.06,2,109.37
+2026-04-28,Google Ads,Performance Max,Conversion,7800,137,111.42,4,266.79
+2026-04-29,Meta,Prospecting - Broad,Awareness,9462,110,138.93,1,51.78
+2026-04-29,Meta,Prospecting - Interest,Consideration,6966,103,131.70,1,52.70
+2026-04-29,Meta,Retargeting,Conversion,3167,65,72.52,3,215.73
+2026-04-29,Google Ads,Search - Brand,Conversion,710,62,50.99,3,158.94
+2026-04-29,Google Ads,Search - Non-brand,Consideration,1863,100,139.94,1,50.96
+2026-04-29,Google Ads,Performance Max,Conversion,8535,163,132.15,8,436.37
+2026-04-30,Meta,Prospecting - Broad,Awareness,10431,140,138.36,1,50.70
+2026-04-30,Meta,Prospecting - Interest,Consideration,4834,75,110.77,1,52.29
+2026-04-30,Meta,Retargeting,Conversion,3157,61,68.21,2,100.24
+2026-04-30,Google Ads,Search - Brand,Conversion,841,72,55.15,3,229.50
+2026-04-30,Google Ads,Search - Non-brand,Consideration,1292,70,121.80,1,51.26
+2026-04-30,Google Ads,Performance Max,Conversion,6416,119,109.87,6,403.99
+2026-05-01,Meta,Prospecting - Broad,Awareness,11346,150,163.14,1,54.24
+2026-05-01,Meta,Prospecting - Interest,Consideration,8482,117,133.66,2,107.35
+2026-05-01,Meta,Retargeting,Conversion,3074,62,70.97,2,94.41
+2026-05-01,Google Ads,Search - Brand,Conversion,817,64,50.05,2,107.17
+2026-05-01,Google Ads,Search - Non-brand,Consideration,1622,83,147.38,2,109.23
+2026-05-01,Google Ads,Performance Max,Conversion,9267,165,125.92,5,337.44
+2026-05-02,Meta,Prospecting - Broad,Awareness,12174,125,161.09,1,52.16
+2026-05-02,Meta,Prospecting - Interest,Consideration,6631,101,117.46,1,51.80
+2026-05-02,Meta,Retargeting,Conversion,3513,69,68.79,2,103.71
+2026-05-02,Google Ads,Search - Brand,Conversion,731,61,48.49,2,92.16
+2026-05-02,Google Ads,Search - Non-brand,Consideration,1430,80,130.09,1,56.13
+2026-05-02,Google Ads,Performance Max,Conversion,6467,104,102.49,5,312.11
+2026-05-03,Meta,Prospecting - Broad,Awareness,8821,117,138.14,1,50.61
+2026-05-03,Meta,Prospecting - Interest,Consideration,5500,84,99.22,2,108.77
+2026-05-03,Meta,Retargeting,Conversion,3729,70,69.54,2,98.38
+2026-05-03,Google Ads,Search - Brand,Conversion,787,78,58.91,2,101.29
+2026-05-03,Google Ads,Search - Non-brand,Consideration,1682,82,124.16,2,99.09
+2026-05-03,Google Ads,Performance Max,Conversion,6278,126,115.91,7,420.48
+2026-05-04,Meta,Prospecting - Broad,Awareness,9505,110,142.17,1,54.72
+2026-05-04,Meta,Prospecting - Interest,Consideration,6156,84,107.86,1,49.92
+2026-05-04,Meta,Retargeting,Conversion,4159,79,75.91,3,184.71
+2026-05-04,Google Ads,Search - Brand,Conversion,817,71,52.12,3,139.94
+2026-05-04,Google Ads,Search - Non-brand,Consideration,1620,89,136.67,1,54.85
+2026-05-04,Google Ads,Performance Max,Conversion,9096,159,115.85,9,454.88
+2026-05-05,Meta,Prospecting - Broad,Awareness,9666,111,146.12,1,50.05
+2026-05-05,Meta,Prospecting - Interest,Consideration,5444,78,109.36,1,51.68
+2026-05-05,Meta,Retargeting,Conversion,3835,73,77.91,2,97.15
+2026-05-05,Google Ads,Search - Brand,Conversion,691,61,48.12,3,151.42
+2026-05-05,Google Ads,Search - Non-brand,Consideration,1571,76,133.00,2,111.77
+2026-05-05,Google Ads,Performance Max,Conversion,6834,135,110.30,7,427.98
+2026-05-06,Meta,Prospecting - Broad,Awareness,9642,100,123.24,1,52.36
+2026-05-06,Meta,Prospecting - Interest,Consideration,7831,94,131.20,2,109.78
+2026-05-06,Meta,Retargeting,Conversion,4134,97,79.39,3,215.88
+2026-05-06,Google Ads,Search - Brand,Conversion,919,72,59.18,3,203.82
+2026-05-06,Google Ads,Search - Non-brand,Consideration,1783,97,152.86,2,93.77
+2026-05-06,Google Ads,Performance Max,Conversion,7429,117,110.01,3,223.66
+2026-05-07,Meta,Prospecting - Broad,Awareness,12216,130,149.22,1,49.31
+2026-05-07,Meta,Prospecting - Interest,Consideration,6120,97,132.13,1,50.63
+2026-05-07,Meta,Retargeting,Conversion,3654,71,78.37,3,205.42
+2026-05-07,Google Ads,Search - Brand,Conversion,722,63,44.42,3,171.31
+2026-05-07,Google Ads,Search - Non-brand,Consideration,1521,81,141.87,2,93.45
+2026-05-07,Google Ads,Performance Max,Conversion,8714,161,124.75,5,298.60
+2026-05-08,Meta,Prospecting - Broad,Awareness,9663,119,127.80,1,50.30
+2026-05-08,Meta,Prospecting - Interest,Consideration,5904,79,118.88,1,51.46
+2026-05-08,Meta,Retargeting,Conversion,4142,97,88.71,3,194.77
+2026-05-08,Google Ads,Search - Brand,Conversion,896,75,55.26,2,111.60
+2026-05-08,Google Ads,Search - Non-brand,Consideration,1436,77,136.92,1,52.45
+2026-05-08,Google Ads,Performance Max,Conversion,7492,133,132.89,6,338.21
+2026-05-09,Meta,Prospecting - Broad,Awareness,13849,157,152.93,2,91.68
+2026-05-09,Meta,Prospecting - Interest,Consideration,6301,90,123.22,1,47.31
+2026-05-09,Meta,Retargeting,Conversion,3440,83,88.01,3,165.86
+2026-05-09,Google Ads,Search - Brand,Conversion,803,73,47.32,3,187.69
+2026-05-09,Google Ads,Search - Non-brand,Consideration,1468,90,153.43,2,108.18
+2026-05-09,Google Ads,Performance Max,Conversion,5758,110,111.55,4,281.07
+2026-05-10,Meta,Prospecting - Broad,Awareness,13166,146,151.81,1,52.17
+2026-05-10,Meta,Prospecting - Interest,Consideration,6642,86,107.70,1,51.51
+2026-05-10,Meta,Retargeting,Conversion,3896,80,72.24,3,225.67
+2026-05-10,Google Ads,Search - Brand,Conversion,576,57,46.42,3,156.76
+2026-05-10,Google Ads,Search - Non-brand,Consideration,1584,91,152.11,2,110.35
+2026-05-10,Google Ads,Performance Max,Conversion,7134,145,107.91,6,387.29
+2026-05-11,Meta,Prospecting - Broad,Awareness,10179,117,130.77,1,57.30
+2026-05-11,Meta,Prospecting - Interest,Consideration,6377,85,116.49,1,57.37
+2026-05-11,Meta,Retargeting,Conversion,2642,61,68.46,2,113.54
+2026-05-11,Google Ads,Search - Brand,Conversion,774,62,45.51,3,197.20
+2026-05-11,Google Ads,Search - Non-brand,Consideration,1958,113,158.00,1,45.77
+2026-05-11,Google Ads,Performance Max,Conversion,6133,117,118.77,6,387.07
+2026-05-12,Meta,Prospecting - Broad,Awareness,12221,148,143.04,1,52.04
+2026-05-12,Meta,Prospecting - Interest,Consideration,6490,83,111.21,2,101.32
+2026-05-12,Meta,Retargeting,Conversion,4207,92,77.20,4,288.32
+2026-05-12,Google Ads,Search - Brand,Conversion,986,83,52.63,3,217.01
+2026-05-12,Google Ads,Search - Non-brand,Consideration,1351,84,160.85,2,112.45
+2026-05-12,Google Ads,Performance Max,Conversion,10032,180,131.46,9,540.46
+2026-05-13,Meta,Prospecting - Broad,Awareness,9235,125,146.95,1,51.95
+2026-05-13,Meta,Prospecting - Interest,Consideration,9492,117,132.33,3,172.41
+2026-05-13,Meta,Retargeting,Conversion,3345,81,66.45,3,207.82
+2026-05-13,Google Ads,Search - Brand,Conversion,681,67,52.93,2,92.51
+2026-05-13,Google Ads,Search - Non-brand,Consideration,1337,81,154.68,1,49.63
+2026-05-13,Google Ads,Performance Max,Conversion,7821,152,110.95,6,369.49
+2026-05-14,Meta,Prospecting - Broad,Awareness,10604,134,143.25,1,48.36
+2026-05-14,Meta,Prospecting - Interest,Consideration,8676,109,129.61,2,102.88
+2026-05-14,Meta,Retargeting,Conversion,4504,91,84.13,4,243.40
+2026-05-14,Google Ads,Search - Brand,Conversion,790,79,52.03,3,144.98
+2026-05-14,Google Ads,Search - Non-brand,Consideration,1465,86,133.67,2,110.73
+2026-05-14,Google Ads,Performance Max,Conversion,8104,157,117.69,6,337.02
+2026-05-15,Meta,Prospecting - Broad,Awareness,9048,104,138.48,1,56.89
+2026-05-15,Meta,Prospecting - Interest,Consideration,8300,103,133.40,2,110.53
+2026-05-15,Meta,Retargeting,Conversion,3240,69,73.76,3,158.64
+2026-05-15,Google Ads,Search - Brand,Conversion,784,77,55.43,2,103.38
+2026-05-15,Google Ads,Search - Non-brand,Consideration,1575,97,137.03,1,47.99
+2026-05-15,Google Ads,Performance Max,Conversion,6288,128,129.48,5,342.81
+2026-05-16,Meta,Prospecting - Broad,Awareness,7671,104,126.86,1,47.11
+2026-05-16,Meta,Prospecting - Interest,Consideration,5410,81,122.51,2,102.24
+2026-05-16,Meta,Retargeting,Conversion,4284,88,74.56,5,277.81
+2026-05-16,Google Ads,Search - Brand,Conversion,883,69,46.80,3,143.11
+2026-05-16,Google Ads,Search - Non-brand,Consideration,1358,76,126.05,1,55.01
+2026-05-16,Google Ads,Performance Max,Conversion,7404,117,117.23,4,231.83
+2026-05-17,Meta,Prospecting - Broad,Awareness,8036,109,134.00,1,47.42
+2026-05-17,Meta,Prospecting - Interest,Consideration,6157,81,110.37,2,115.32
+2026-05-17,Meta,Retargeting,Conversion,3115,76,76.59,3,191.22
+2026-05-17,Google Ads,Search - Brand,Conversion,901,70,58.57,3,201.80
+2026-05-17,Google Ads,Search - Non-brand,Consideration,1700,84,123.03,2,96.14
+2026-05-17,Google Ads,Performance Max,Conversion,6429,126,99.53,5,321.78
+2026-05-18,Meta,Prospecting - Broad,Awareness,13569,139,140.65,1,45.92
+2026-05-18,Meta,Prospecting - Interest,Consideration,5754,77,107.94,1,53.27
+2026-05-18,Meta,Retargeting,Conversion,3190,78,73.27,3,202.62
+2026-05-18,Google Ads,Search - Brand,Conversion,854,73,52.30,4,241.71
+2026-05-18,Google Ads,Search - Non-brand,Consideration,1418,87,160.72,1,51.82
+2026-05-18,Google Ads,Performance Max,Conversion,10131,164,133.20,9,483.63
+2026-05-19,Meta,Prospecting - Broad,Awareness,10735,146,145.70,1,46.62
+2026-05-19,Meta,Prospecting - Interest,Consideration,6774,97,122.83,2,114.06
+2026-05-19,Meta,Retargeting,Conversion,4415,83,77.86,3,195.17
+2026-05-19,Google Ads,Search - Brand,Conversion,791,70,52.83,2,103.35
+2026-05-19,Google Ads,Search - Non-brand,Consideration,1302,82,141.36,1,50.98
+2026-05-19,Google Ads,Performance Max,Conversion,6352,105,101.80,5,332.77
+2026-05-20,Meta,Prospecting - Broad,Awareness,8541,103,131.67,1,52.40
+2026-05-20,Meta,Prospecting - Interest,Consideration,7119,99,131.85,2,112.01
+2026-05-20,Meta,Retargeting,Conversion,4175,83,77.60,3,167.76
+2026-05-20,Google Ads,Search - Brand,Conversion,661,67,56.39,3,221.82
+2026-05-20,Google Ads,Search - Non-brand,Consideration,1378,83,151.16,1,55.67
+2026-05-20,Google Ads,Performance Max,Conversion,6780,137,109.43,4,259.27
+2026-05-21,Meta,Prospecting - Broad,Awareness,8768,109,135.45,1,57.16
+2026-05-21,Meta,Prospecting - Interest,Consideration,7217,106,121.32,1,57.78
+2026-05-21,Meta,Retargeting,Conversion,4713,94,86.16,4,274.79
+2026-05-21,Google Ads,Search - Brand,Conversion,991,79,59.21,3,184.55
+2026-05-21,Google Ads,Search - Non-brand,Consideration,1471,88,157.82,2,105.16
+2026-05-21,Google Ads,Performance Max,Conversion,8040,144,131.76,6,348.99
+2026-05-22,Meta,Prospecting - Broad,Awareness,9320,122,121.79,1,53.64
+2026-05-22,Meta,Prospecting - Interest,Consideration,6244,88,125.90,1,48.84
+2026-05-22,Meta,Retargeting,Conversion,2920,68,70.25,3,198.27
+2026-05-22,Google Ads,Search - Brand,Conversion,835,70,58.30,3,212.83
+2026-05-22,Google Ads,Search - Non-brand,Consideration,1714,90,161.86,1,51.99
+2026-05-22,Google Ads,Performance Max,Conversion,7887,157,115.87,7,410.91
+2026-05-23,Meta,Prospecting - Broad,Awareness,13542,148,152.56,1,48.44
+2026-05-23,Meta,Prospecting - Interest,Consideration,7966,97,110.27,2,104.09
+2026-05-23,Meta,Retargeting,Conversion,4016,86,87.97,3,193.47
+2026-05-23,Google Ads,Search - Brand,Conversion,773,62,51.28,3,162.14
+2026-05-23,Google Ads,Search - Non-brand,Consideration,1592,91,153.32,2,113.56
+2026-05-23,Google Ads,Performance Max,Conversion,5885,122,107.61,5,286.72
+2026-05-24,Meta,Prospecting - Broad,Awareness,14898,160,153.48,2,97.67
+2026-05-24,Meta,Prospecting - Interest,Consideration,6502,86,123.96,2,107.13
+2026-05-24,Meta,Retargeting,Conversion,3954,85,82.32,3,154.16
+2026-05-24,Google Ads,Search - Brand,Conversion,924,72,58.73,3,146.39
+2026-05-24,Google Ads,Search - Non-brand,Consideration,1904,93,150.42,2,105.25
+2026-05-24,Google Ads,Performance Max,Conversion,7860,148,124.81,8,478.46

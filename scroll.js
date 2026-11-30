@@ -30,7 +30,7 @@
  const dialog = document.createElement('dialog');
  dialog.className = 'case-preview-dialog';
  dialog.setAttribute('aria-labelledby','case-preview-title');
- dialog.innerHTML = '<div class="case-preview-toolbar"><h2 id="case-preview-title"></h2><div><a class="case-preview-full">Open full case study <span aria-hidden="true">↗</span></a><button type="button" class="case-preview-close" aria-label="Close preview">×</button></div></div><div class="case-preview-viewport"><iframe title="Case study preview" allow="autoplay; fullscreen" loading="eager"></iframe></div>';
+ dialog.innerHTML = '<div class="case-preview-toolbar"><h2 id="case-preview-title"></h2><div><a class="case-preview-full" href="index.html">Open full case study <span aria-hidden="true">↗</span></a><button type="button" class="case-preview-close" aria-label="Close preview">×</button></div></div><div class="case-preview-viewport"><iframe title="Case study preview" allow="autoplay; fullscreen" loading="eager"></iframe></div>';
  document.body.append(dialog);
  const frame = dialog.querySelector('iframe');
  const viewport = dialog.querySelector('.case-preview-viewport');
