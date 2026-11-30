@@ -562,6 +562,12 @@ body:has(.analytics-consent){padding-bottom:180px}
 .hubspot-gallery img{display:block;width:100%;height:auto;border:1px solid #d9dedf;border-radius:4px;background:#fff}
 .hubspot-gallery figcaption{font-size:13px;line-height:1.55;color:#637081;margin-top:10px}
 @media(max-width:700px){.hubspot-gallery{grid-template-columns:1fr;gap:22px}}
+.case-shot{margin:28px 0 12px;max-width:980px}
+.case-shot img{display:block;width:100%;height:auto;border:1px solid #d9dedf;border-radius:4px;background:#fff}
+.case-shot figcaption{font-size:13px;line-height:1.55;color:#637081;margin-top:10px}
+.looker-actions{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin:8px 0 22px}
+.looker-actions .demo-button{margin:0}
+.looker-actions .project-link{margin-top:0}
 /* Wide concept diagrams keep their aspect ratio; data tables scroll instead of squashing. */
 .story-section>.source-image-link img[src$=".svg"]{height:auto;width:100%;max-width:100%;max-height:none}
 @media(max-width:700px){

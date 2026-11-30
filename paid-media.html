@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script src="analytics.js?v=cases2"></script>
+  <script src="analytics.js?v=cases3"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Digital Campaign &amp; Paid Media | Pardis Shirvani</title>
@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="Independent personal project: a full-funnel Meta and Google Ads launch plan for Bracken, a fictional Canadian DTC body-care brand, with benchmark-based KPI targets.">
 <meta name="twitter:image" content="https://pshirvani90.github.io/og-image.png">
 <meta name="twitter:image:alt" content="Pardis Shirvani, Integrated Marketing &amp; Digital Strategy">
-<link rel="stylesheet" href="style.css?v=cases2">
+<link rel="stylesheet" href="style.css?v=cases3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -106,7 +106,7 @@
           <p>Planning-assumption test budget, not real spend</p>
         </article>
       </div>
-      <p class="disclaimer">Independent personal project. Bracken is a fictional brand created for this portfolio. No real client, real media spend, or measured campaign results are claimed. Figures below are labelled as planning assumptions, projected targets, or published industry benchmarks.</p>
+      <p class="disclaimer">Independent personal project. Bracken is a fictional brand created for this portfolio. No real client, real media spend, or measured campaign results are claimed. Figures below are labelled as planning assumptions, projected targets, or published industry benchmarks. A Looker Studio dashboard later on this page is an illustrative simulation of this plan, not a live account.</p>
     </section>
 
     <section class="role-grid" id="role">
@@ -425,12 +425,32 @@
               <td>Efficiency by weeks 10–12</td>
               <td>No Canadian DTC ROAS benchmark cited here</td>
               <td>Move toward a 1.5× return on ad spend as a planning target, using the assumed CAD $58 AOV only for discussion</td>
-              <td>Planning assumption / stretch target. Early weeks are expected to be less efficient while tests run. Not a revenue forecast.</td>
+              <td>Planning assumption / stretch target. Early weeks are expected to be less efficient while tests run. Not a revenue forecast. The simulated dashboard below averages 1.26 and does not replace this target.</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p class="disclaimer">Sources: WordStream by LocaliQ, <a href="https://www.wordstream.com/ppc-benchmarks" rel="noopener" target="_blank">Digital Benchmarks by Industry: PPC</a> and the 2026 Search Advertising Benchmarks report (13,474 US campaigns, April 2025–March 2026); WordStream, <a href="https://www.wordstream.com/blog/conversion-rate-benchmarks" rel="noopener" target="_blank">Conversion Rate Benchmarks</a> (updated 26 October 2026); WordStream, Facebook Ads Benchmarks 2026 (1,892 US campaigns, 1 April 2025–30 June 2026; published medians). I reviewed these sources while writing this case. They are US datasets in USD and should not be read as Canadian results for Bracken.</p>
+    </section>
+
+    <section class="story-section" id="looker-studio">
+      <h2>Built in Looker Studio</h2>
+      <p>I built a public Looker Studio dashboard on a simulated 12-week dataset for Bracken, so the reporting view is visible without a live ad account. The file has 504 daily rows, from 2 March to 24 May 2026, across Meta and Google Ads. It is an illustration of how I would read the plan, not media that was bought and not a result that replaces the targets above.</p>
+      <p>The CAD $48,000 figure on this page stays a planning assumption. The simulation spends CAD $47,799.92, close to that assumption. In the same file: 1,055 purchases, CAD $60,323.08 revenue, ROAS 1.26, CPA CAD $45.31, and CTR 1.93%. Average order value in the file is about CAD $57, near the CAD $58 figure used only to discuss targets.</p>
+      <p>The dashboard shows scorecards for those totals, a weekly revenue trend, ROAS by campaign, a campaign table, and spend by funnel stage. Platform and date filters sit at the top so a week or a channel can be isolated.</p>
+      <figure class="case-shot">
+        <a href="assets/looker-bracken-dashboard.webp">
+          <img src="assets/looker-bracken-dashboard.webp" width="907" height="835" loading="lazy" decoding="async" alt="Looker Studio dashboard of simulated Bracken paid media from 2 March to 24 May 2026: scorecards for CAD spend, revenue, ROAS 1.26, 1,055 purchases, CPA, and CTR, plus a weekly revenue trend, ROAS by campaign, a campaign table, and spend by funnel stage. Simulated data for a fictional brand, not a live account.">
+        </a>
+        <figcaption>Simulated data for a fictional brand. Not real client results, and not a substitute for the planning targets above.</figcaption>
+      </figure>
+      <div class="looker-actions">
+        <a class="demo-button" href="https://datastudio.google.com/reporting/2659b8b5-f92e-4f83-b781-d019004b5426/page/iNcEG" target="_blank" rel="noopener">View live dashboard</a>
+        <a class="project-link" href="assets/bracken-simulated-campaign-data.csv" download>Download sample dataset</a>
+      </div>
+      <h3>What a marketer would read</h3>
+      <p>Search Brand (ROAS 2.88) and Performance Max (ROAS 2.81) lead efficiency. Prospecting Broad is the least efficient campaign (ROAS 0.30) and still spends about CAD $10,577, more than brand search. The account average of 1.26 hides that split. The 1.5× ROAS line in the targets table remains the planning target. This simulation does not hit it, which is what you would expect from a first 12-week mix that still puts a large share of spend into broad prospecting.</p>
+      <p class="disclaimer">Illustrative simulation only. Totals come from the sample dataset linked above (504 rows). No ads were purchased, and these figures are not measured client performance.</p>
     </section>
 
     <section class="story-section" id="optimization">
@@ -477,11 +497,11 @@
     <section class="story-section" id="tools">
       <h2>Tools &amp; skills</h2>
       <h3>Tools</h3>
-      <p>Meta Ads · Google Ads · Google Analytics 4 (GA4) · UTM taxonomy · CampaignIQ (portfolio reporting tool)</p>
+      <p>Meta Ads · Google Ads · Looker Studio · Google Analytics 4 (GA4) · UTM taxonomy · CampaignIQ (portfolio reporting tool)</p>
       <h3>Skills demonstrated</h3>
       <p>Paid media planning · Full-funnel campaign architecture · Audience strategy · Creative testing · Budget allocation and pacing · Conversion tracking · KPI target setting · Optimization rules</p>
       <h3>Project disclaimer</h3>
-      <p>Independent portfolio case study. Bracken is a fictional Canadian DTC brand created for this personal project. Analysis, budgets, and KPI targets are for educational and demonstration purposes. No media was purchased, and no real campaign performance is shown. Not affiliated with Meta, Google, or any body-care retailer. Related work: <a href="crm-journey.html">CRM and email marketing</a> for the same concept brand, plus <a href="analytics.html">marketing analytics</a> and <a href="campaigniq.html">CampaignIQ</a>.</p>
+      <p>Independent portfolio case study. Bracken is a fictional Canadian DTC brand created for this personal project. Analysis, budgets, and KPI targets are for educational and demonstration purposes. No media was purchased. The Looker Studio dashboard on this page is an illustrative simulation, not real campaign performance. Not affiliated with Meta, Google, or any body-care retailer. Related work: <a href="crm-journey.html">CRM and email marketing</a> for the same concept brand, plus <a href="analytics.html">marketing analytics</a> and <a href="campaigniq.html">CampaignIQ</a>.</p>
     </section>
 
     <nav aria-label="Case study navigation" class="case-bottom case-traversal">

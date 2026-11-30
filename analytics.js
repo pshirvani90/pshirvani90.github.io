@@ -132,7 +132,7 @@
       'loyalty-program':'Pril Loyalty Program', 'henkel-ecommerce':'Henkel E-commerce Strategy',
       'partner-invitation':'Partner Invitation',
       audience:'Audience Strategy', structure:'Campaign Structure', creative:'Creative Testing',
-      budget:'Budget', tracking:'Conversion Tracking', kpis:'KPI Targets', optimization:'Optimization',
+      budget:'Budget', tracking:'Conversion Tracking', kpis:'KPI Targets', optimization:'Optimization', 'looker-studio':'Built in Looker Studio',
       journey:'Journey Map', segmentation:'Segmentation', scoring:'Lead Scoring', flows:'Email and SMS Flows', 'email-marketing':'Email Marketing', 'hubspot-build':'Built in HubSpot',
       personalization:'Personalization', tests:'Test Plan', measurement:'Measurement'
     };
