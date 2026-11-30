@@ -53,7 +53,7 @@
     'campaigns.html':'More Campaign Work', 'strategy.html':'Strategy Projects',
     'analytics.html':'Marketing Analytics', 'academic.html':'Academic Case Studies',
     'campaigniq.html':'CampaignIQ', 'paid-media.html':'Digital Campaign & Paid Media',
-    'crm-journey.html':'CRM & Customer Journey'
+    'crm-journey.html':'CRM, Email Marketing & Customer Journey'
   };
   const file = location.pathname.split('/').pop() || 'index.html';
   const cleanLocation = new URL(location.origin + location.pathname);
@@ -133,7 +133,7 @@
       'partner-invitation':'Partner Invitation',
       audience:'Audience Strategy', structure:'Campaign Structure', creative:'Creative Testing',
       budget:'Budget', tracking:'Conversion Tracking', kpis:'KPI Targets', optimization:'Optimization',
-      journey:'Journey Map', segmentation:'Segmentation', scoring:'Lead Scoring', flows:'Email and SMS Flows',
+      journey:'Journey Map', segmentation:'Segmentation', scoring:'Lead Scoring', flows:'Email and SMS Flows', 'email-marketing':'Email Marketing', 'hubspot-build':'Built in HubSpot',
       personalization:'Personalization', tests:'Test Plan', measurement:'Measurement'
     };
     if ('IntersectionObserver' in window) {

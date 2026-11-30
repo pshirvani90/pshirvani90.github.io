@@ -556,6 +556,12 @@ body:has(.analytics-consent){padding-bottom:180px}
 @media(forced-colors:active){.analytics-consent{border:2px solid CanvasText;background:Canvas;color:CanvasText}.analytics-consent-accept,.analytics-consent-decline{border:2px solid ButtonText;background:ButtonFace;color:ButtonText}}
 @media(prefers-reduced-motion:reduce){.analytics-consent{scroll-behavior:auto}}
 #main[tabindex="-1"]:focus{outline:none}
+.hubspot-gallery{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:28px 0 8px}
+.hubspot-gallery figure{margin:0;min-width:0}
+.hubspot-gallery a{display:block}
+.hubspot-gallery img{display:block;width:100%;height:auto;border:1px solid #d9dedf;border-radius:4px;background:#fff}
+.hubspot-gallery figcaption{font-size:13px;line-height:1.55;color:#637081;margin-top:10px}
+@media(max-width:700px){.hubspot-gallery{grid-template-columns:1fr;gap:22px}}
 /* Wide concept diagrams keep their aspect ratio; data tables scroll instead of squashing. */
 .story-section>.source-image-link img[src$=".svg"]{height:auto;width:100%;max-width:100%;max-height:none}
 @media(max-width:700px){
