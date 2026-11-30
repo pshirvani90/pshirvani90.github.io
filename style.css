@@ -370,7 +370,7 @@ main section.experience-snapshot{padding:24px 4% 26px}
 .experience-gallery .work-card:has(a):hover{border-color:#466555}
 .experience-gallery-project{display:flex;flex:1;flex-direction:column;color:inherit;text-decoration:none;min-width:0}
 .experience-gallery-project:focus-visible{outline-offset:-4px}
-.experience-gallery-project img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#e3e9e4}
+.experience-gallery-project img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#e3e9e4}
 .experience-gallery-copy{display:flex;flex:1;flex-direction:column;gap:6px;padding:clamp(14px,1.4vw,23px)}
 .experience-gallery .experience-gallery-type{color:#466555;font-size:11px;letter-spacing:.1em;margin:0}
 .experience-gallery .work-card h3{font:400 clamp(20px,1.8vw,27px)/1.25 Georgia,serif;color:var(--ink);margin:0}
@@ -527,7 +527,7 @@ main #professional-work{background:#fff;border-top:2px solid #c8d3cb;padding-top
 #education p{font-size:13px}
 
 /* WebP project illustrations keep the same frame as the PNG fallback. */
-.project-grid picture{display:block;line-height:0}
+.project-grid picture{display:block;width:100%;min-width:0;flex-shrink:0;line-height:0}
 
 /* Footer privacy link beside the LinkedIn mark. */
 .footer-privacy{display:inline-block;margin-left:18px;padding:6px 2px;color:#fff;font-size:14px;line-height:1.4;vertical-align:middle;text-decoration:underline;text-underline-offset:3px}
@@ -573,3 +573,4 @@ body:has(.analytics-consent){padding-bottom:180px}
 @media(max-width:700px){
   .table-scroll caption{position:sticky;left:0;max-width:calc(100vw - 48px);white-space:normal;box-sizing:border-box}
 }
+
