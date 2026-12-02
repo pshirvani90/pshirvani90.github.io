@@ -33,20 +33,27 @@
   let choice = stored === '1' ? 'denied' : stored === '0' ? 'granted' : 'unknown';
   const isLocal = ['localhost', '127.0.0.1', ''].includes(location.hostname);
   const debug = query.get('analytics_debug') === '1';
-  // Block hits until consent is granted on a public host. Consent Mode v2 defaults
-  // stay denied in the dataLayer; the gtag library itself is not loaded until then.
-  window['ga-disable-' + id] = true;
+  // Public hosts use GA4 advanced consent mode. Unknown and granted visitors load
+  // gtag.js. Storage stays denied until Accept, so a visitor who has not chosen
+  // sends cookieless pings. A stored Accept is applied before the first hit.
+  // Decline, ?analytics=off, and localhost stay fully blocked.
+  const sendAnalytics = choice !== 'denied' && !isLocal;
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function() { window.dataLayer.push(arguments); };
-  gtag('consent', 'default', {
-    ad_storage: 'denied',
-    ad_user_data: 'denied',
-    ad_personalization: 'denied',
-    analytics_storage: 'denied',
-    functionality_storage: 'denied',
-    personalization_storage: 'denied',
-    security_storage: 'granted'
-  });
+  if (sendAnalytics) {
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'denied',
+      personalization_storage: 'denied',
+      security_storage: 'granted'
+    });
+    if (choice === 'granted') gtag('consent', 'update', {analytics_storage: 'granted'});
+  } else {
+    window['ga-disable-' + id] = true;
+  }
   const caseNames = {
     'persil.html':'Persil', 'pril.html':'Pril', 'samsung.html':'Samsung',
     'trade-collective.html':'B2B Marketing', 'taiste.html':'T(AI)STE Studio',
@@ -62,24 +69,18 @@
     if (value) cleanLocation.searchParams.set(key, value);
   });
   const track = (name, parameters = {}) => {
-    if (choice !== 'granted' || isLocal) return;
+    if (choice === 'denied' || isLocal) return;
     gtag('event', name, {page_path:location.pathname, ...parameters, ...(debug ? {debug_mode:true} : {})});
   };
   window.portfolioTrack = track;
-  let started = false;
-  const enableAnalytics = () => {
-    if (choice !== 'granted' || isLocal || started) return;
-    started = true;
-    window['ga-disable-' + id] = false;
-    gtag('consent', 'update', {analytics_storage: 'granted'});
+  if (sendAnalytics) {
     gtag('js', new Date());
     gtag('config', id, {page_location:cleanLocation.href, ...(debug ? {debug_mode:true} : {})});
     const script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
-    document.head.append(script);
-    bindTracking();
-  };
+    (document.head || document.documentElement).append(script);
+  }
   const fileNameOf = url => {
     try { return decodeURIComponent(url.pathname.split('/').pop() || ''); }
     catch { return url.pathname.split('/').pop() || ''; }
@@ -245,7 +246,7 @@
     title.textContent = 'Analytics on this site';
     const text = document.createElement('p');
     text.id = 'analytics-consent-text';
-    text.textContent = 'Google Analytics stays off unless you accept. It helps me see which projects are visited. No advertising cookies.';
+    text.textContent = 'Before you choose, this site sends Google Analytics anonymous, cookieless measurement pings. No analytics cookies are set, and no identifiers are stored. Accept allows analytics cookies for fuller measurement. Decline, or ?analytics=off, stops all analytics. No advertising cookies.';
     const privacy = document.createElement('a');
     privacy.href = 'privacy.html';
     privacy.textContent = 'Privacy details';
@@ -262,13 +263,14 @@
     decline.addEventListener('click', () => {
       choice = 'denied';
       writeOpt('1');
+      window['ga-disable-' + id] = true;
       dismissBanner(banner);
     });
     accept.addEventListener('click', () => {
       choice = 'granted';
       writeOpt('0');
       dismissBanner(banner);
-      enableAnalytics();
+      if (!isLocal) gtag('consent', 'update', {analytics_storage: 'granted'});
     });
     actions.append(decline, accept);
     const copy = document.createElement('div');
@@ -280,8 +282,8 @@
   };
   const ready = () => {
     showOwnerNotice();
-    if (choice === 'granted') enableAnalytics();
-    else if (choice === 'unknown') showBanner();
+    if ((choice === 'unknown' || choice === 'granted') && !isLocal) bindTracking();
+    if (choice === 'unknown') showBanner();
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready, {once:true});
   else ready();
