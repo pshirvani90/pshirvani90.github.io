@@ -30,14 +30,15 @@
   if (query.get('analytics') === 'off') writeOpt('1');
   if (query.get('analytics') === 'on') writeOpt('0');
   const stored = readOpt();
-  let choice = stored === '1' ? 'denied' : stored === '0' ? 'granted' : 'unknown';
+  // Only an explicit opt-out blocks analytics. A previous Accept ('0') is
+  // cookieless, the same as no saved choice.
+  const optedOut = stored === '1';
   const isLocal = ['localhost', '127.0.0.1', ''].includes(location.hostname);
   const debug = query.get('analytics_debug') === '1';
-  // Public hosts use GA4 advanced consent mode. Unknown and granted visitors load
-  // gtag.js. Storage stays denied until Accept, so a visitor who has not chosen
-  // sends cookieless pings. A stored Accept is applied before the first hit.
-  // Decline, ?analytics=off, and localhost stay fully blocked.
-  const sendAnalytics = choice !== 'denied' && !isLocal;
+  // Public hosts send GA4 cookieless pings. Consent Mode v2 storage stays
+  // denied, so no analytics cookies are set. ?analytics=off and localhost
+  // stay fully blocked.
+  const sendAnalytics = !optedOut && !isLocal;
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function() { window.dataLayer.push(arguments); };
   if (sendAnalytics) {
@@ -50,7 +51,6 @@
       personalization_storage: 'denied',
       security_storage: 'granted'
     });
-    if (choice === 'granted') gtag('consent', 'update', {analytics_storage: 'granted'});
   } else {
     window['ga-disable-' + id] = true;
   }
@@ -69,7 +69,7 @@
     if (value) cleanLocation.searchParams.set(key, value);
   });
   const track = (name, parameters = {}) => {
-    if (choice === 'denied' || isLocal) return;
+    if (optedOut || isLocal) return;
     gtag('event', name, {page_path:location.pathname, ...parameters, ...(debug ? {debug_mode:true} : {})});
   };
   window.portfolioTrack = track;
@@ -214,76 +214,20 @@
   }
   const showOwnerNotice = () => {
     if (!query.has('analytics')) return;
-    const excluded = choice !== 'granted' || isLocal;
+    const excluded = optedOut || isLocal;
     const notice = document.createElement('aside');
     notice.className = 'analytics-owner-notice';
     notice.setAttribute('role', 'status');
-    notice.append(document.createTextNode(excluded ? 'Your visits in this browser are excluded from portfolio analytics. ' : 'Portfolio analytics is enabled in this browser. '));
+    notice.append(document.createTextNode(excluded ? 'Your visits in this browser are excluded from portfolio analytics. ' : 'Cookieless portfolio analytics is on in this browser. '));
     const change = document.createElement('a');
     change.textContent = excluded ? 'Enable analytics' : 'Exclude my visits';
     change.href = location.pathname + '?analytics=' + (excluded ? 'on' : 'off');
     notice.append(change);
     document.body.append(notice);
   };
-  const dismissBanner = banner => {
-    banner.remove();
-    const main = document.getElementById('main');
-    if (!main) return;
-    if (!main.hasAttribute('tabindex')) main.setAttribute('tabindex', '-1');
-    main.focus({preventScroll:true});
-  };
-  const showBanner = () => {
-    if (document.querySelector('.analytics-consent')) return;
-    const banner = document.createElement('div');
-    banner.className = 'analytics-consent';
-    banner.setAttribute('role', 'dialog');
-    banner.setAttribute('aria-modal', 'false');
-    banner.setAttribute('aria-labelledby', 'analytics-consent-title');
-    banner.setAttribute('aria-describedby', 'analytics-consent-text');
-    banner.tabIndex = -1;
-    const title = document.createElement('h2');
-    title.id = 'analytics-consent-title';
-    title.textContent = 'Analytics on this site';
-    const text = document.createElement('p');
-    text.id = 'analytics-consent-text';
-    text.textContent = 'Before you choose, this site sends Google Analytics anonymous, cookieless measurement pings. No analytics cookies are set, and no identifiers are stored. Accept allows analytics cookies for fuller measurement. Decline, or ?analytics=off, stops all analytics. No advertising cookies.';
-    const privacy = document.createElement('a');
-    privacy.href = 'privacy.html';
-    privacy.textContent = 'Privacy details';
-    const actions = document.createElement('div');
-    actions.className = 'analytics-consent-actions';
-    const decline = document.createElement('button');
-    decline.type = 'button';
-    decline.className = 'analytics-consent-decline';
-    decline.textContent = 'Decline';
-    const accept = document.createElement('button');
-    accept.type = 'button';
-    accept.className = 'analytics-consent-accept';
-    accept.textContent = 'Accept';
-    decline.addEventListener('click', () => {
-      choice = 'denied';
-      writeOpt('1');
-      window['ga-disable-' + id] = true;
-      dismissBanner(banner);
-    });
-    accept.addEventListener('click', () => {
-      choice = 'granted';
-      writeOpt('0');
-      dismissBanner(banner);
-      if (!isLocal) gtag('consent', 'update', {analytics_storage: 'granted'});
-    });
-    actions.append(decline, accept);
-    const copy = document.createElement('div');
-    copy.className = 'analytics-consent-copy';
-    copy.append(title, text);
-    banner.append(copy, actions, privacy);
-    document.body.append(banner);
-    banner.focus({preventScroll:true});
-  };
   const ready = () => {
     showOwnerNotice();
-    if ((choice === 'unknown' || choice === 'granted') && !isLocal) bindTracking();
-    if (choice === 'unknown') showBanner();
+    if (sendAnalytics) bindTracking();
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready, {once:true});
   else ready();
