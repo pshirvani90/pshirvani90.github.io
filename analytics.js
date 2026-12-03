@@ -19,41 +19,17 @@
     });
     return;
   }
-  const OPT_OUT = 'portfolio_analytics_optout';
-  const readOpt = () => {
-    try { return localStorage.getItem(OPT_OUT); } catch { return null; }
+  const store = {
+    get() { try { return localStorage.getItem('portfolio_analytics_optout') === '1'; } catch { return false; } },
+    set(value) { try { localStorage.setItem('portfolio_analytics_optout', value ? '1' : '0'); } catch {} }
   };
-  const writeOpt = value => {
-    try { localStorage.setItem(OPT_OUT, value); } catch {}
-  };
-  // Owner switches keep working: ?analytics=off stores the opt-out, ?analytics=on clears it.
-  if (query.get('analytics') === 'off') writeOpt('1');
-  if (query.get('analytics') === 'on') writeOpt('0');
-  const stored = readOpt();
-  // Only an explicit opt-out blocks analytics. A previous Accept ('0') is
-  // cookieless, the same as no saved choice.
-  const optedOut = stored === '1';
-  const isLocal = ['localhost', '127.0.0.1', ''].includes(location.hostname);
+  if (query.get('analytics') === 'off') store.set(true);
+  if (query.get('analytics') === 'on') store.set(false);
+  const disabled = store.get() || ['localhost','127.0.0.1',''].includes(location.hostname);
+  window['ga-disable-' + id] = disabled;
   const debug = query.get('analytics_debug') === '1';
-  // Public hosts send GA4 cookieless pings. Consent Mode v2 storage stays
-  // denied, so no analytics cookies are set. ?analytics=off and localhost
-  // stay fully blocked.
-  const sendAnalytics = !optedOut && !isLocal;
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function() { window.dataLayer.push(arguments); };
-  if (sendAnalytics) {
-    gtag('consent', 'default', {
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied',
-      analytics_storage: 'denied',
-      functionality_storage: 'denied',
-      personalization_storage: 'denied',
-      security_storage: 'granted'
-    });
-  } else {
-    window['ga-disable-' + id] = true;
-  }
   const caseNames = {
     'persil.html':'Persil', 'pril.html':'Pril', 'samsung.html':'Samsung',
     'trade-collective.html':'B2B Marketing', 'taiste.html':'T(AI)STE Studio',
@@ -68,59 +44,50 @@
     const value = query.get(key);
     if (value) cleanLocation.searchParams.set(key, value);
   });
-  const track = (name, parameters = {}) => {
-    if (optedOut || isLocal) return;
-    gtag('event', name, {page_path:location.pathname, ...parameters, ...(debug ? {debug_mode:true} : {})});
-  };
-  window.portfolioTrack = track;
-  if (sendAnalytics) {
+  if (!disabled) {
     gtag('js', new Date());
     gtag('config', id, {page_location:cleanLocation.href, ...(debug ? {debug_mode:true} : {})});
     const script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
-    (document.head || document.documentElement).append(script);
+    document.head.append(script);
   }
-  const fileNameOf = url => {
-    try { return decodeURIComponent(url.pathname.split('/').pop() || ''); }
-    catch { return url.pathname.split('/').pop() || ''; }
+  const track = (name, parameters = {}) => {
+    if (disabled) return;
+    gtag('event', name, {page_path:location.pathname, ...parameters, ...(debug ? {debug_mode:true} : {})});
   };
-  const isDocument = url => url.origin === location.origin && /\.(pdf|docx?|pptx?|xlsx?|csv)$/i.test(url.pathname);
-  function bindTracking() {
-    if (bindTracking.done) return;
-    bindTracking.done = true;
+  window.portfolioTrack = track;
+  const ready = () => {
+    if (query.has('analytics')) {
+      const notice = document.createElement('aside');
+      notice.className = 'analytics-owner-notice';
+      notice.setAttribute('role','status');
+      notice.append(document.createTextNode(disabled ? 'Your visits in this browser are excluded from portfolio analytics. ' : 'Portfolio analytics is enabled in this browser. '));
+      const change = document.createElement('a');
+      change.textContent = disabled ? 'Enable analytics' : 'Exclude my visits';
+      change.href = location.pathname + '?analytics=' + (disabled ? 'on' : 'off');
+      notice.append(change);
+      document.body.append(notice);
+    }
+    if (disabled) return;
     if (caseNames[file]) track('case_view', {case_name:caseNames[file]});
     const recent = new Map();
     document.addEventListener('click', event => {
       const link = event.target.closest('a[href]');
       if (!link) return;
-      let url;
-      try { url = new URL(link.href, location.href); } catch { return; }
+      const url = new URL(link.href, location.href);
       const placement = link.closest('.site-nav') ? 'navigation' : link.closest('footer') ? 'footer' : 'content';
       let name;
-      const params = {link_placement:placement};
       if (link.matches('.home-banner a.home-iq-button') && url.origin === location.origin && url.pathname === location.pathname && url.hash === '#professional-work') name = 'explore_work_click';
       else if (url.protocol === 'mailto:') name = 'contact_email';
       else if (url.protocol === 'tel:') name = 'contact_phone';
       else if (/(^|\.)linkedin\.com$/.test(url.hostname)) name = 'linkedin_click';
       else if (url.origin === location.origin && url.pathname.startsWith('/campaign-analyzer')) name = 'campaigniq_click';
       else if (url.origin === location.origin && /\.(pdf|docx?)$/i.test(url.pathname) && /resume|cv/i.test(url.pathname)) name = 'resume_download';
-      else if (isDocument(url)) {
-        name = 'file_download';
-        params.file_name = fileNameOf(url);
-        params.link_url = url.href;
-      } else if ((url.protocol === 'http:' || url.protocol === 'https:') && url.origin !== location.origin) {
-        name = 'outbound_click';
-        params.link_url = url.href;
-        params.link_domain = url.hostname.replace(/^www\./, '');
-      }
       if (!name) return;
-      const dedupeKey = (name === 'outbound_click' || name === 'file_download')
-        ? name + '|' + (params.link_url || params.file_name || params.section_name || '')
-        : name;
-      if (Date.now() - (recent.get(dedupeKey) || 0) < 1000) return;
-      recent.set(dedupeKey, Date.now());
-      track(name, params);
+      if (Date.now() - (recent.get(name) || 0) < 1000) return;
+      recent.set(name, Date.now());
+      track(name, {link_placement:placement});
     });
     document.addEventListener('portfolio:preview', event => {
       const label = event.detail.caseName.replace(/^HENKEL\s*\|\s*/i, '');
@@ -181,12 +148,12 @@
       if (!scheduled) { scheduled = true; requestAnimationFrame(measureDepth); }
     }, {passive:true});
     document.querySelectorAll('video').forEach((video,index) => {
-      let interacted = false, videoStarted = false;
+      let interacted = false, started = false;
       const progress = new Set();
       const title = video.getAttribute('aria-label') || `${caseNames[file] || 'Portfolio'} video ${index + 1}`;
       const start = () => {
-        if (videoStarted || !interacted || document.visibilityState !== 'visible') return;
-        videoStarted = true;
+        if (started || !interacted || document.visibilityState !== 'visible') return;
+        started = true;
         track('portfolio_video_start', {video_title:title});
       };
       const interact = () => {
@@ -197,7 +164,7 @@
       video.addEventListener('keydown', interact);
       video.addEventListener('play', start);
       video.addEventListener('timeupdate', () => {
-        if (!videoStarted || video.seeking || video.paused || !isFinite(video.duration)) return;
+        if (!started || video.seeking || video.paused || !isFinite(video.duration)) return;
         const percent = video.currentTime / video.duration * 100;
         [25,50,75].forEach(point => {
           if (percent >= point && !progress.has(point)) {
@@ -206,28 +173,11 @@
         });
       });
       video.addEventListener('ended', () => {
-        if (videoStarted && !progress.has(100)) {
+        if (started && !progress.has(100)) {
           progress.add(100); track('portfolio_video_complete', {video_title:title});
         }
       });
     });
-  }
-  const showOwnerNotice = () => {
-    if (!query.has('analytics')) return;
-    const excluded = optedOut || isLocal;
-    const notice = document.createElement('aside');
-    notice.className = 'analytics-owner-notice';
-    notice.setAttribute('role', 'status');
-    notice.append(document.createTextNode(excluded ? 'Your visits in this browser are excluded from portfolio analytics. ' : 'Cookieless portfolio analytics is on in this browser. '));
-    const change = document.createElement('a');
-    change.textContent = excluded ? 'Enable analytics' : 'Exclude my visits';
-    change.href = location.pathname + '?analytics=' + (excluded ? 'on' : 'off');
-    notice.append(change);
-    document.body.append(notice);
-  };
-  const ready = () => {
-    showOwnerNotice();
-    if (sendAnalytics) bindTracking();
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready, {once:true});
   else ready();

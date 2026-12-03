@@ -529,16 +529,10 @@ main #professional-work{background:#fff;border-top:2px solid #c8d3cb;padding-top
 /* WebP project illustrations keep the same frame as the PNG fallback. */
 .project-grid picture{display:block;width:100%;min-width:0;flex-shrink:0;line-height:0}
 
-/* Footer privacy link beside the LinkedIn mark. */
-.footer-privacy{display:inline-block;margin-left:18px;padding:6px 2px;color:#fff;font-size:14px;line-height:1.4;vertical-align:middle;text-decoration:underline;text-underline-offset:3px}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 footer .linkedin{position:relative}
 footer a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 
-.privacy-page .story-section{max-width:760px}
-.privacy-page .story-section p,.privacy-page .story-section li{font-size:16px;line-height:1.75}
-.privacy-page .story-section h2{margin-top:8px}
-.privacy-page code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;background:#e7ece8;padding:1px 5px;border-radius:3px}
 #main[tabindex="-1"]:focus{outline:none}
 .hubspot-gallery{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:28px 0 8px}
 .hubspot-gallery figure{margin:0;min-width:0}
